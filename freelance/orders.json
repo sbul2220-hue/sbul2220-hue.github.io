@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:28:02.192027+00:00",
+ "updated": "2026-12-21T16:58:01.074754+00:00",
  "items": [
   {
    "id": "5533099",
@@ -112,13 +112,6 @@
    "url": "https://www.fl.ru/projects/5533093/emblema-v-stl.html",
    "description": "Необходимо получить STL, ровную, красивую. Техника барельеф.",
    "pubDate": "Mon, 21 Dec 2026 11:50:46 GMT"
-  },
-  {
-   "id": "5533088",
-   "title": "Диагностика медленного запуска Telegram Mini App и сбоев WebRTC / LiveKit",
-   "url": "https://www.fl.ru/projects/5533088/diagnostika-medlennogo-zapuska-telegram-mini-app-i-sboev-webrtc---livekit.html",
-   "description": "Ищем сетевого инженера или SRE с опытом работы с публичными веб-сервисами и видеосвязью. Нужна удалённая консультация с диагностикой, затем возможно внедрение.\n\nУ нас сервис...",
-   "pubDate": "Mon, 21 Dec 2026 10:56:32 GMT"
   },
   {
    "id": "5533087",
@@ -420,6 +413,13 @@
    "url": "https://www.fl.ru/projects/5533028/sozdanie-sayta-s-nulya-wordpress-woocommerce.html",
    "description": "создание сайта с нуля wordpress woocommerce",
    "pubDate": "Sun, 20 Dec 2026 18:44:32 GMT"
+  },
+  {
+   "id": "5533033",
+   "title": "курсовой проект в компас 3D",
+   "url": "https://www.fl.ru/projects/5533033/kursovoy-proekt-v-kompas-3d.html",
+   "description": "нужно сделать курсовой проект, составить чертеж в компасе. файл с заданием прикрепляю ниже. 22 вариант. сделать нужно до 22 числа",
+   "pubDate": "Sun, 20 Dec 2026 18:44:08 GMT"
   }
  ]
 }
