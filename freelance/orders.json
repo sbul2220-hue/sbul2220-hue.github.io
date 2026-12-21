@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:58:00.850549+00:00",
+ "updated": "2026-12-21T03:28:00.853656+00:00",
  "items": [
   {
    "id": "5532983",
@@ -7,6 +7,13 @@
    "url": "https://www.fl.ru/projects/5532983/sozdat-dizayn-plastikovogo-stakana-v-programme-kompas-3d-ili-pohojih.html",
    "description": "Более подробное ТЗ по стакану пришлю по запросу выбранному исполнителю\nМодель стакана нужна для проектирования пресс-формы для литься пластмасс\nИсполнитель должен разбираться в проектировании пресс-форм\nУ исполнителя должна быть хорошая насмотренность дизайнерских работ хозяйственных товаров\nУ исполнителя должен быть портфтолио работ в том числе с дизайном хозтоваров\nРезультат работы должен быть в файлах формата stl или stp",
    "pubDate": "Sun, 20 Dec 2026 07:01:23 GMT"
+  },
+  {
+   "id": "5533045",
+   "title": "Требуется переводчик с китайского в Гуанчжоу/Фошань (для всех)",
+   "url": "https://www.fl.ru/projects/5533045/trebuetsya-perevodchik-s-kitayskogo-v-guanchjou-foshan.html",
+   "description": "Для помощи в переговорах с фабрикой.",
+   "pubDate": "Mon, 21 Dec 2026 03:16:05 GMT"
   },
   {
    "id": "5533034",
@@ -413,13 +420,6 @@
    "url": "https://www.fl.ru/projects/5532903/mobilnoe-prilojenie-flutter--backend--adminka--gorodskoy-multiservis-poezdok-i-uslug-mvp.html",
    "description": "Заголовок: Разработка кроссплатформенного мобильного приложения (Flutter + Backend + Админка) — городской мультисервис поездок и услуг (MVP)\nОписание задачи:\nИщем сработанную...",
    "pubDate": "Sat, 19 Dec 2026 05:54:14 GMT"
-  },
-  {
-   "id": "5532906",
-   "title": "Разработка КМД",
-   "url": "https://www.fl.ru/projects/5532906/razrabotka-kmd.html",
-   "description": "Необходимо разработать КМД, пишите сроки и стоимость.",
-   "pubDate": "Sat, 19 Dec 2026 05:52:59 GMT"
   }
  ]
 }
