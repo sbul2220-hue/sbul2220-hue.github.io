@@ -1,13 +1,6 @@
 {
- "updated": "2026-12-27T14:58:00.756477+00:00",
+ "updated": "2026-12-27T15:28:01.686756+00:00",
  "items": [
-  {
-   "id": "5533642",
-   "title": "Ищу контент мейкеров для создания вирусных видео",
-   "url": "https://www.fl.ru/projects/5533642/ischu-kontent-meykerov-dlya-sozdaniya-virusnyih-video.html",
-   "description": "Ищу контент-креатора для музыкального проекта fimakym SOUND LAB\nМы создаём библиотеки семплов в направлениях IDM, Glitch, Experimental и Electronic Music.\nИщу человека, который...",
-   "pubDate": "Sun, 27 Dec 2026 14:43:02 GMT"
-  },
   {
    "id": "5533641",
    "title": "Устранить проблему с верефикацией на портале",
@@ -420,6 +413,13 @@
    "url": "https://www.fl.ru/projects/5533515/parsing-i-avtomatizatsiya-ishodyaschih-rassyilok-s-pomoschyu-ii-chat-bota.html",
    "description": "Разработать техническую настройку по парсингу, настроить исходящие сообщения через ИИ-бота и общение с клиентом до квалификации с передачей в отдел продаж, обеспечить избежание...",
    "pubDate": "Fri, 25 Dec 2026 17:21:23 GMT"
+  },
+  {
+   "id": "5533518",
+   "title": "Видео в тикток",
+   "url": "https://www.fl.ru/projects/5533518/video-v-tiktok.html",
+   "description": "Мне нужно сделать хорошее, интересное видео, идею подберите сами. Ролик про дизайн. Сначала напишите идею ролика в лс, идеи нужны очень завлекающие, чтоб зритель сразу...",
+   "pubDate": "Fri, 25 Dec 2026 17:20:59 GMT"
   }
  ]
 }
