@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-27T11:58:00.674713+00:00",
+ "updated": "2026-12-27T12:28:02.188408+00:00",
  "items": [
+  {
+   "id": "5533630",
+   "title": "Разработчик Ruby on Rails (Spree Commerce 6) + React/TypeScript — доработка маркетплейса",
+   "url": "https://www.fl.ru/projects/5533630/razrabotchik-ruby-on-rails-spree-commerce-6--react-typescript--dorabotka-marketpleysa.html",
+   "description": "Ищу опытного Full-stack разработчика (Ruby on Rails + React / Next.js / TypeScript) для доработки и поддержки существующего маркетплейса. Проект построен на open-source и...",
+   "pubDate": "Sun, 27 Dec 2026 12:25:15 GMT"
+  },
+  {
+   "id": "5533632",
+   "title": "Настроить и запустить рекламу на маркетплейсах Яндекс.Маркет и Wildberries",
+   "url": "https://www.fl.ru/projects/5533632/nastroit-i-zapustit-reklamu-na-marketpleysah-yandeksmarket-i-wildberries.html",
+   "description": "Требуется настроить и запустить рекламу для товаров на маркетплейсах Яндекс.Маркет и Wildberries.\n-----\nЗадачи:\n- Запуск и проведение рекламных кампаний на маркетплейсах;\n-...",
+   "pubDate": "Sun, 27 Dec 2026 12:25:08 GMT"
+  },
+  {
+   "id": "5533631",
+   "title": "Создать ИИ-ролики по промту + онлайн-обучение",
+   "url": "https://www.fl.ru/projects/5533631/sozdat-ii-roliki-po-promtu--onlayn-obuchenie.html",
+   "description": "Проект на 200 часов. Пакет ИИ-роликов по промту  — от промта до видео.\n\nОбъём: ролики  60  -120 сек (горизонталь/вертикаль);  \nИнструменты: свои генераторы, монтаж и...",
+   "pubDate": "Sun, 27 Dec 2026 12:24:42 GMT"
+  },
   {
    "id": "5533627",
    "title": "векторизация круглого клейма",
@@ -399,27 +420,6 @@
    "url": "https://www.fl.ru/projects/5533513/trebuetsya-sozdat-parser-vakansiy-.html",
    "description": "Нужен сервис или бот для получения  актуальных вакансий с любых специализирвоанных ресурсов или ТГ каналов про работу.\nТочно нужны:\n- специализация (если есть)\n- название...",
    "pubDate": "Fri, 25 Dec 2026 14:23:08 GMT"
-  },
-  {
-   "id": "5533512",
-   "title": "Сделать правки по работе",
-   "url": "https://www.fl.ru/projects/5533512/sdelat-pravki-po-rabote-.html",
-   "description": "Убрать все следы ии двойные пробелы тире и т.п. содержание в целом менять не  нужно, также проверить в целом чтобы все содержание было по госту",
-   "pubDate": "Fri, 25 Dec 2026 14:23:01 GMT"
-  },
-  {
-   "id": "5533502",
-   "title": "Ищем дизайнера для разработки и верстки каталога продукции",
-   "url": "https://www.fl.ru/projects/5533502/ischem-dizaynera-dlya-razrabotki-i-verstki-kataloga-produktsii.html",
-   "description": "О проекте:\nКомпании требуется опытный графический дизайнер для создания печатного и электронного каталога продукции.\n\nЗадачи:\n- Разработка дизайн-концепции и модульной сетки...",
-   "pubDate": "Fri, 25 Dec 2026 13:26:28 GMT"
-  },
-  {
-   "id": "5533414",
-   "title": "Обучение реверс-инжинирингу мобильных игр (Бюджет: 5 000  &#8381;, для всех)",
-   "url": "https://www.fl.ru/projects/5533414/obuchenie-revers-injiniringu-mobilnyih-igr.html",
-   "description": "Ищу наставника по реверс-инжинирингу мобильных игр.\n\nИнтересует практическое обучение:\n\n• GameGuardian и Cheat Engine.\n• Работа с памятью, указателями и офсетами.\n• Unity IL2CPP, Il2CppDumper, Ghidra.\n• Поиск и изменение игровых значений в офлайн-играх.\n• Редактирование сохранений.\n• Написание Lua-скриптов.\n\nНачальные знания имеются.",
-   "pubDate": "Fri, 25 Dec 2026 12:45:14 GMT"
   }
  ]
 }
